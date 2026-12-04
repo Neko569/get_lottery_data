@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-03 22:32:10",
+  "generated_at": "2026-12-04 22:32:13",
   "source": "kaijiang.500.com",
   "game": "排列三",
   "game_no": "pls",
-  "total": 7790,
+  "total": 7791,
   "items": [
+    {
+      "term": "26324",
+      "draw_time": "2026-12-04 21:25:00",
+      "draw_result": "3,2,2",
+      "numbers": [
+        "3",
+        "2",
+        "2"
+      ]
+    },
     {
       "term": "26323",
       "draw_time": "2026-12-03 21:25:00",
