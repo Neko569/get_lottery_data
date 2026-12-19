@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-17 22:31:39",
+  "generated_at": "2026-12-19 22:33:33",
   "source": "kaijiang.500.com",
   "game": "福彩3D",
   "game_no": "fc3d",
-  "total": 7834,
+  "total": 7835,
   "items": [
+    {
+      "term": "2026339",
+      "draw_time": "2026-12-19 21:15:00",
+      "draw_result": "0,4,9",
+      "numbers": [
+        "0",
+        "4",
+        "9"
+      ]
+    },
     {
       "term": "2026337",
       "draw_time": "2026-12-17 21:15:00",
