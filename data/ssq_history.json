@@ -1,10 +1,26 @@
 {
-  "generated_at": "2026-12-20 22:31:28",
+  "generated_at": "2026-12-22 22:31:58",
   "source": "kaijiang.500.com",
   "game": "双色球",
   "game_no": "ssq",
-  "total": 3542,
+  "total": 3543,
   "items": [
+    {
+      "term": "26147",
+      "draw_time": "2026-12-22 21:15:00",
+      "draw_result": "09,10,17,19,29,33|12",
+      "front_numbers": [
+        "09",
+        "10",
+        "17",
+        "19",
+        "29",
+        "33"
+      ],
+      "back_numbers": [
+        "12"
+      ]
+    },
     {
       "term": "26146",
       "draw_time": "2026-12-20 21:15:00",
