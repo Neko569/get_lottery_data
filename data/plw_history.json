@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-27 22:32:02",
+  "generated_at": "2026-12-28 22:32:03",
   "source": "kaijiang.500.com",
   "game": "排列五",
   "game_no": "plw",
-  "total": 7811,
+  "total": 7812,
   "items": [
+    {
+      "term": "26348",
+      "draw_time": "2026-12-28 21:25:00",
+      "draw_result": "5,9,8,0,8",
+      "numbers": [
+        "5",
+        "9",
+        "8",
+        "0",
+        "8"
+      ]
+    },
     {
       "term": "26347",
       "draw_time": "2026-12-27 21:25:00",
